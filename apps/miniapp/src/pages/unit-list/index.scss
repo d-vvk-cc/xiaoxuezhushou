@@ -1,0 +1,109 @@
+.units {
+  padding: var(--s-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+
+  &__header {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: var(--s-4);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  &__header-tag {
+    color: var(--text-muted);
+    font-size: 12px;
+  }
+  &__header-title {
+    color: var(--text-primary);
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  &__placeholder {
+    padding: var(--s-7) var(--s-4);
+    text-align: center;
+    color: var(--text-muted);
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-3);
+    align-items: center;
+
+    &--error {
+      color: var(--danger);
+    }
+  }
+  &__placeholder-emoji {
+    font-size: 48px;
+    line-height: 1;
+  }
+
+  &__retry {
+    min-width: 96px;
+    height: 36px;
+    line-height: 36px;
+    background: var(--brand-primary);
+    color: #fff;
+    font-size: 13px;
+    border-radius: var(--radius-md);
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-3);
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: var(--s-4);
+    box-shadow: var(--shadow-sm);
+  }
+
+  &__item-idx {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-md);
+    background: var(--brand-primary-bg);
+    color: var(--brand-primary);
+    font-weight: 600;
+    font-size: 15px;
+    text-align: center;
+    line-height: 36px;
+    flex-shrink: 0;
+  }
+
+  &__item-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  &__item-title {
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  &__item-meta {
+    color: var(--text-muted);
+    font-size: 12px;
+  }
+
+  &__item-chev {
+    color: var(--text-muted);
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+}

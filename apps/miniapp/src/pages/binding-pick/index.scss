@@ -1,0 +1,117 @@
+.pick {
+  padding: var(--s-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+
+  &__hint {
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+
+  &__tabs {
+    display: flex;
+    gap: var(--s-2);
+  }
+
+  &__tab {
+    flex: 1;
+    padding: var(--s-3) 0;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    font-size: 14px;
+
+    &--on {
+      background: var(--brand-primary-bg);
+      border-color: var(--brand-primary);
+      color: var(--brand-primary);
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-3);
+  }
+
+  &__placeholder {
+    padding: var(--s-6) 0;
+    text-align: center;
+    color: var(--text-muted);
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--s-4);
+
+    &--on {
+      border-color: var(--brand-primary);
+      background: var(--brand-primary-bg);
+    }
+  }
+
+  &__item-radio {
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    .pick__item--on & {
+      border-color: var(--brand-primary);
+    }
+  }
+
+  &__item-radio-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 999px;
+    background: var(--brand-primary);
+  }
+
+  &__item-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  &__item-title {
+    font-size: 15px;
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  &__item-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  &__confirm {
+    height: 48px;
+    line-height: 48px;
+    background: var(--brand-primary);
+    color: #fff;
+    border-radius: var(--radius-md);
+    font-size: 15px;
+    text-align: center;
+
+    &[disabled] {
+      background: var(--border);
+      color: var(--text-muted);
+    }
+  }
+}

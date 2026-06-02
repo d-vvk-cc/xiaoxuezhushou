@@ -1,0 +1,56 @@
+{
+  "name": "@xxkc/miniapp",
+  "version": "0.0.1",
+  "private": true,
+  "description": "小学课程 AI 辅助学习 · 微信小程序（Taro 4 · React）",
+  "templateInfo": {
+    "name": "default",
+    "typescript": true,
+    "css": "sass",
+    "framework": "React"
+  },
+  "scripts": {
+    "build:weapp": "taro build --type weapp",
+    "build:weapp:watch": "taro build --type weapp --watch",
+    "dev": "npm run build:weapp:watch",
+    "lint": "eslint --ext .ts,.tsx src",
+    "typecheck": "tsc --noEmit"
+  },
+  "browserslist": [
+    "last 3 versions",
+    "Android >= 4.1",
+    "iOS >= 8"
+  ],
+  "dependencies": {
+    "@babel/runtime": "^7.23.9",
+    "@tarojs/components": "4.0.8",
+    "@tarojs/helper": "4.0.8",
+    "@tarojs/plugin-framework-react": "4.0.8",
+    "@tarojs/plugin-platform-weapp": "4.0.8",
+    "@tarojs/react": "4.0.8",
+    "@tarojs/runtime": "4.0.8",
+    "@tarojs/shared": "4.0.8",
+    "@tarojs/taro": "4.0.8",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.9",
+    "@tarojs/cli": "4.0.8",
+    "@tarojs/test-utils-react": "^1.1.0",
+    "@tarojs/webpack5-runner": "4.0.8",
+    "@types/react": "^18.2.55",
+    "@types/webpack-env": "^1.18.4",
+    "@typescript-eslint/eslint-plugin": "^7.0.1",
+    "@typescript-eslint/parser": "^7.0.1",
+    "babel-preset-taro": "4.0.8",
+    "eslint": "^8.56.0",
+    "eslint-config-taro": "4.0.8",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "postcss": "^8.4.35",
+    "sass": "^1.70.0",
+    "terser-webpack-plugin": "^5.3.10",
+    "typescript": "^5.3.3"
+  }
+}

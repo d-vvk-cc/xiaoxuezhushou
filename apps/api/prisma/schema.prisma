@@ -1,0 +1,22 @@
+// 这个文件 Day 1 只是占位。
+// Day 1 跑通 docker compose + 执行完 db/0001_init_schema.sql 之后，
+// 回到 apps/api 执行：
+//   pnpm prisma:pull       # 会从数据库反向生成完整 model（覆盖下面 placeholder）
+//   pnpm prisma:generate
+//
+// 若你想跳过 pull 直接手写，把 previewFeatures 打开也行。
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  url        = env("DATABASE_URL")
+  extensions = [vector, pg_trgm]
+}
+
+/// placeholder —— 跑 `pnpm prisma:pull` 后会被真实 15 张表覆盖
+model health_probe {
+  id Int @id @default(autoincrement())
+}
